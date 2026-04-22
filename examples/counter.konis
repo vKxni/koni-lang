@@ -1,0 +1,13 @@
+// counter.konis — script file, runs directly with: koni run examples/counter.konis
+// Demonstrates: while loop, mutation, conditionals
+
+fn main() -> Void {
+  let i: Int = 0;
+  while (i < 5) {
+    print(i);
+    i = i + 1;
+  }
+  if (i == 5) {
+    print("done!");
+  }
+}

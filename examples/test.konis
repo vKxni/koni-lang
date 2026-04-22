@@ -1,0 +1,8 @@
+fn main() -> Void {
+    let n: Int = 23
+    if (n > 2) {
+        print("hello")
+    } else {
+        print("bye")
+    }
+}

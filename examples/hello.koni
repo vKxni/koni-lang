@@ -1,0 +1,22 @@
+// hello.koni — compiled Koni module
+// Demonstrates: records, functions, let bindings, field access, string concat
+
+record User {
+  name: String,
+  age: Int
+}
+
+fn greet(user: User) -> Void {
+  print("Hello, " ++ user.name ++ "!");
+}
+
+fn birthday(u: User) -> Int {
+  return u.age + 1;
+}
+
+fn main() -> Void {
+  let alice: User = User { name: "Alice", age: 30 };
+  greet(alice);
+  let nextAge: Int = birthday(alice);
+  print(nextAge);
+}

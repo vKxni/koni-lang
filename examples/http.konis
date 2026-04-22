@@ -1,0 +1,8 @@
+// http.konis — script file, runs directly
+// Demonstrates: HttpResponse built-in record, http_get, field access
+
+fn main() -> Void {
+  let resp: HttpResponse = http_get("https://httpbin.org/get");
+  print(resp.status);
+  print(resp.body);
+}
